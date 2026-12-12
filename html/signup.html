@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="../css/style.css" />
-    <title>Document</title>
+    <title>Sign Up !</title>
   </head>
   <body id="top">
     <header>
@@ -14,9 +14,41 @@
         <a href="contact.html">Contact</a>
         <a href="riskcalculator.html">Risk Calculator</a>
         <a href="riskcalculator.html">Trading Calculator</a>
-        <a href="portfolio.html">Portfolio</a>
+        <a href="portfolio.html">Wallet</a>
       </nav>
       <a class="button" href="#top">Get Started</a>
     </header>
+    <div class="signup-page">
+    <form class="signup-form" action="signup.html" method="post">
+      <h1 class="signup-title">Create your account</h1>
+      <p class="signup-registered">Already registered? <a class="signup-link" href="login.html">Sign in</a></p>
+
+      <div class="signup-row">
+        <div class="signup-col">
+          <label class="signup-label" for="signup-first-name">First name</label>
+          <input class="signup-input" type="text" id="signup-first-name" required>
+        </div>
+        <div class="signup-col">
+          <label class="signup-label" for="signup-last-name">Last name</label>
+          <input class="signup-input" type="text" id="signup-last-name" required>
+        </div>
+      </div>
+
+      <label class="signup-label" for="signup-email">Email</label>
+      <input class="signup-input" type="email" id="signup-email" required>
+
+      <label class="signup-label" for="signup-password">Password</label>
+      <input class="signup-input" type="password" id="signup-password" minlength="8" required>
+
+      <label class="signup-label" for="signup-referral">Referral code <span class="signup-optional">(optional)</span></label>
+      <input class="signup-input" type="text" id="signup-referral">
+
+      <div class="signup-terms">
+        <input class="signup-checkbox" type="checkbox" id="signup-terms" required>
+        <label class="signup-terms-label" for="signup-terms">I agree to the <a class="signup-link" href="#">Terms of Agreement</a> and understand that trading crypto is risky.</label>
+      </div>
+
+      <button class="signup-button" type="submit">Sign up</button>
+    </form>
   </body>
 </html>

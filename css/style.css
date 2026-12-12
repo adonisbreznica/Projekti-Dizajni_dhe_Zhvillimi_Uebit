@@ -19,7 +19,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 2px solid rgba(0, 184, 230, 0.3);
+  border-bottom: 1px solid rgba(0, 184, 230, 0.3);
   z-index: 1000;
   position: fixed;
   width: 100%;
@@ -76,7 +76,8 @@ nav a:hover {
 #sectioni {
   color: white;
   background-color: #02070a;
-  padding-top: 20px;
+  padding-top: 40px;
+  padding-bottom: 40px;
 }
 #sectioni h1 {
   color: white;
@@ -115,22 +116,21 @@ nav a:hover {
   padding-bottom: 15px;
 }
 #sectioni input {
-  background-color: #00b8e6;
-  color: black;
-  /* font-family: "Lobster", cursive; */
-  font-family: Sansation;
-  font-size: 20px;
-  font-weight: 200;
+  margin-top: 10px;
+  width: 35%;
+  height: 35px;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-bottom: 16px;
+  background: #02070a;
+  color: #fff;
+  border: 1px solid #12303b;
   border-radius: 8px;
-  border: 2px solid #374151;
-  padding-right: 10px;
+  font-size: 16px;
 }
 #sectioni input:hover {
-  background-color: #00b8e6;
-  color: #1f2937;
-  /* font-family: "Lobster", cursive; */
-  border-radius: 8px;
-  border: 2px solid white;
+  outline: none;
+  border-color: #00b8e6;
 }
 #sectioni label {
   color: white;
@@ -154,10 +154,10 @@ nav a:hover {
   margin-left: 30%;
   margin-right: 30%;
   background-color: #02070a;
-  border: 2px solid rgba(0, 184, 230, 0.3);
+  border: 1px solid rgba(0, 184, 230, 0.3);
 }
 .hero {
-  border-bottom: 2px solid rgba(0, 184, 230, 0.3);
+  border-bottom: 1px solid rgba(0, 184, 230, 0.3);
 }
 .divider {
   padding-top: 25px;
@@ -197,11 +197,13 @@ nav a:hover {
   background-color: #02070a;
   color: #00b8e6;
   padding: 25px 10px;
+  border-bottom: 1px solid rgba(0, 184, 230, 0.3);
+  border-top: 1px solid rgba(0, 184, 230, 0.3);
 }
 .stats p {
   color: white;
 }
-/* AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA */
+
 .signup-page {
   min-height: 960px;
   display: grid;
@@ -222,7 +224,7 @@ nav a:hover {
 .signup-form {
   width: 100%;
   max-width: 420px;
-  padding: 32px;
+  padding: 31px;
   box-sizing: border-box;
   background: #050e13;
   border: 1px solid #12303b;
@@ -292,6 +294,60 @@ nav a:hover {
     sans-serif;
   cursor: pointer;
 }
+.section-mid {
+  padding-top: 100px;
+  display: grid;
+  grid-template-columns: repeat(2, 260px);
+  gap: 100px;
+  column-gap: 250px;
+  justify-content: center;
+}
+.card {
+  padding-top: 50px;
+  margin-bottom: 25px;
+  width: 360px;
+  height: 280px;
+  box-sizing: border-box;
+  padding: 24px;
+  background: #02070a;
+  color: #00b8e6;
+  border: 1px solid rgba(0, 184, 230, 0.3);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 0 15px rgba(0, 184, 230, 0.3);
+}
+.number {
+  font-size: 48px;
+  font-weight: bold;
+}
+.card h3 {
+  margin: 0 0 8px 0;
+  font-size: 22px;
+}
+.card p {
+  color: white;
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.8;
+}
+.card:hover {
+  background: #00b8e6;
+  color: #02070a;
+}
+/* #sectioni,
+.stats,
+.section-mid {
+  background:
+    radial-gradient(
+      circle at 30% 20%,
+      rgba(0, 184, 230, 0.28),
+      transparent 50%
+    ),
+    #02070a;
+} */
+/* Background ?? *\ 
 /* AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA */
 footer {
   width: 100%;
@@ -302,7 +358,7 @@ footer {
   box-sizing: border-box;
   display: flex;
   flex-direction: row;
-  border-top: 2px solid rgba(0, 184, 230, 0.3); /* Vija mbi footer opsionale */
+  border-top: 1px solid rgba(0, 184, 230, 0.3); /* Vija mbi footer opsionale */
 }
 
 footer div {
@@ -442,7 +498,7 @@ footer #social_links ul li a:hover {
     display: flex;
   }
   header nav a {
-    margin: 12px 0 0 0;
+    margin: 11px 0 0 0;
   }
   .button {
     display: none;

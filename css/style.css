@@ -1,14 +1,18 @@
 @import url("https://googleapis.com");
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #02070a;
+  font-family: Sansation;
+  font-weight:300;
+  /* font-family: Arial, Helvetica, sans-serif; */
+  /* background-color: #02070a; */
+  background-color: #010305;
+  margin: 0px;
 }
 main {
   padding-top: 65px;
 }
 header {
-  background-color: #02070a;
-  padding-top: 8px;
+  background-color: #010305;
+  padding-top: 16px;
   padding-bottom: 15px;
   padding-left: 40px;
   padding-right: 40px;
@@ -25,20 +29,22 @@ header {
 
 .logo {
   color: #00b8e6;
-  font-size: 24px;
-  font-weight: bold;
+  font-size: 28px;
+  font-weight: 400;
+  font-style: italic;
 }
 nav a {
   color: white;
   text-decoration: none;
   margin-left: 25px;
+  font-size: 18px;
 }
 nav a:hover {
   color: #00b8e6;
 }
 .button {
   background-color: #00b8e6;
-  color: #02070a;
+  color: #010305;
   padding: 10px 20px;
   border-radius: 20px;
   text-decoration: none;
@@ -57,7 +63,7 @@ nav a:hover {
   left: 50%;
   transform: translate(-50%, -50%);
   background-color: #00b8e6;
-  color: #02070a;
+  color: #010305;
   padding: 12px 28px;
   border-radius: 20px;
   text-decoration: none;
@@ -69,12 +75,12 @@ nav a:hover {
 }
 #sectioni {
   color: white;
-  background-color: #02070a;
+  background-color: #010305;
   padding-top: 20px;
 }
 #sectioni h1 {
   color: white;
-  font-family:
+  /* font-family:
     system-ui,
     -apple-system,
     BlinkMacSystemFont,
@@ -85,13 +91,13 @@ nav a:hover {
     Cantarell,
     "Open Sans",
     "Helvetica Neue",
-    sans-serif;
+    sans-serif; */
   padding-top: 10px;
   font-weight: bold;
 }
 #sectioni h2 {
   color: white;
-  font-family:
+  /* font-family:
     system-ui,
     -apple-system,
     BlinkMacSystemFont,
@@ -102,16 +108,17 @@ nav a:hover {
     Cantarell,
     "Open Sans",
     "Helvetica Neue",
-    sans-serif;
+    sans-serif; */
   font-weight: 100;
-  font-size: 14px;
+  font-size: 20px;
   margin-top: -10px;
   padding-bottom: 15px;
 }
 #sectioni input {
   background-color: #00b8e6;
   color: black;
-  font-family: "Lobster", cursive;
+  /* font-family: "Lobster", cursive; */
+  font-family: Sansation;
   font-size: 20px;
   font-weight: 200;
   border-radius: 8px;
@@ -121,13 +128,13 @@ nav a:hover {
 #sectioni input:hover {
   background-color: #00b8e6;
   color: #1f2937;
-  font-family: "Lobster", cursive;
+  /* font-family: "Lobster", cursive; */
   border-radius: 8px;
   border: 2px solid white;
 }
 #sectioni label {
   color: white;
-  font-family:
+  /* font-family:
     system-ui,
     -apple-system,
     BlinkMacSystemFont,
@@ -138,7 +145,7 @@ nav a:hover {
     Cantarell,
     "Open Sans",
     "Helvetica Neue",
-    sans-serif;
+    sans-serif; */
   font-size: 15px;
   font-weight: 100;
   text-align: left;
@@ -146,7 +153,7 @@ nav a:hover {
 .fields {
   margin-left: 30%;
   margin-right: 30%;
-  background-color: #02070a;
+  background-color: #010305;
   border: 2px solid rgba(0, 184, 230, 0.3);
 }
 .hero {
@@ -187,7 +194,7 @@ nav a:hover {
   justify-content: space-around;
   align-items: center;
   text-align: center;
-  background-color: #02070a;
+  background-color: #010305;
   color: #00b8e6;
   padding: 25px 10px;
 }
@@ -289,6 +296,7 @@ footer {
   height: 200px;
   /* margin-top: 100px; */
   padding: 25px;
+  padding-bottom: 5px;
   box-sizing: border-box;
   display: flex;
   flex-direction: row;
@@ -296,7 +304,7 @@ footer {
 }
 
 footer div {
-  width: 50%;
+  width: 33%;
   height: 100%;
 }
 
@@ -308,6 +316,21 @@ footer #nav nav {
   justify-content: space-around;
 }
 
+footer #nav nav a {
+  color: lightgray;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 16px;
+}
+
+footer #social_links{
+  border-left: 1px solid #00b8e6;
+
+
+} 
+
+
+
 footer #social_links ul {
   height: 100%;
   width: 100%;
@@ -317,17 +340,103 @@ footer #social_links ul {
   display: flex;
   flex-direction: column;
   justify-content: space-around;
-  border-left: 1px solid #00b8e6;
+  font-size: 16px;
 }
 
 footer #social_links ul li a {
-  color: white;
+  color: lightgrey;
   text-decoration: none;
   margin-left: 25px;
 }
 
 footer #social_links ul li a:hover {
   color: #00b8e6;
+}
+
+footer #social_icons{
+    border-left: 1px solid #00b8e6;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    padding-left: 2.5%;
+    padding-right: 2.5%;
+    justify-content: space-evenly;
+}
+
+footer #social_icons ul {
+  height: 25%;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0px;
+  margin: 0px;
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  justify-content:  center;
+  gap: 5%;
+  font-size: 16px;
+}
+
+footer #social_icons span {
+  height: 25%;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0px;
+  margin: 0px;
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  justify-content:  center;
+  gap: 5%;
+  font-size: 16px;
+}
+
+footer #social_icons span .footer_button{
+
+  padding: 10px 20px;
+
+  border-radius: 20px;
+  text-decoration: none;
+  font-family: Sansation;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+#footer_button_1{
+    background-color: #00b8e6;
+    color: #010305;
+      border: none;
+    
+}
+#footer_button_2{
+    background-color: #010305;
+    color: #00b8e6;
+    border: 1px solid #00b8e6;
+}
+/* footer #social_links ul li a {
+  color: lightgrey;
+  text-decoration: none;
+  margin-left: 25px;
+}
+
+footer #social_links ul li a:hover {
+  color: #00b8e6;
+} */
+
+
+#CopyR{
+width: 100%;
+box-sizing: border-box;
+padding: 7.5px;
+display: flex;
+color: lightgray;
+font-size: 16px;
+justify-content: center;
+text-align: center;
+
+
+
+
 }
 
 /* Media Query */

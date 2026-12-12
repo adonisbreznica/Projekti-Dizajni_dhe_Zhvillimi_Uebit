@@ -207,6 +207,7 @@ nav a:hover {
   display: grid;
   place-items: center;
   padding: 24px;
+  padding-top: 180px;
   box-sizing: border-box;
   color: #fff;
   font-family: Arial, sans-serif; /* ?? */
@@ -226,6 +227,7 @@ nav a:hover {
   background: #050e13;
   border: 1px solid #12303b;
   border-radius: 12px;
+  margin-bottom: 100px;
 }
 .signup-form h1 {
   margin: 0 0 8px;

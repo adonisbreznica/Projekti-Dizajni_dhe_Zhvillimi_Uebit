@@ -1,7 +1,7 @@
 @import url("https://googleapis.com");
 body {
   font-family: Sansation;
-  font-weight:300;
+  font-weight: 300;
   /* font-family: Arial, Helvetica, sans-serif; */
   /* background-color: #02070a; */
   background-color: #010305;
@@ -323,13 +323,9 @@ footer #nav nav a {
   font-size: 16px;
 }
 
-footer #social_links{
+footer #social_links {
   border-left: 1px solid #00b8e6;
-
-
-} 
-
-
+}
 
 footer #social_links ul {
   height: 100%;
@@ -353,14 +349,14 @@ footer #social_links ul li a:hover {
   color: #00b8e6;
 }
 
-footer #social_icons{
-    border-left: 1px solid #00b8e6;
-    box-sizing: border-box;
-    display: flex;
-    flex-direction: column;
-    padding-left: 2.5%;
-    padding-right: 2.5%;
-    justify-content: space-evenly;
+footer #social_icons {
+  border-left: 1px solid #00b8e6;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  padding-left: 2.5%;
+  padding-right: 2.5%;
+  justify-content: space-evenly;
 }
 
 footer #social_icons ul {
@@ -372,7 +368,7 @@ footer #social_icons ul {
   list-style: none;
   display: flex;
   flex-direction: row;
-  justify-content:  center;
+  justify-content: center;
   gap: 5%;
   font-size: 16px;
 }
@@ -386,13 +382,12 @@ footer #social_icons span {
   list-style: none;
   display: flex;
   flex-direction: row;
-  justify-content:  center;
+  justify-content: center;
   gap: 5%;
   font-size: 16px;
 }
 
-footer #social_icons span .footer_button{
-
+footer #social_icons span .footer_button {
   padding: 10px 20px;
 
   border-radius: 20px;
@@ -402,16 +397,15 @@ footer #social_icons span .footer_button{
   font-size: 17px;
 }
 
-#footer_button_1{
-    background-color: #00b8e6;
-    color: #010305;
-      border: none;
-    
+#footer_button_1 {
+  background-color: #00b8e6;
+  color: #010305;
+  border: none;
 }
-#footer_button_2{
-    background-color: #010305;
-    color: #00b8e6;
-    border: 1px solid #00b8e6;
+#footer_button_2 {
+  background-color: #010305;
+  color: #00b8e6;
+  border: 1px solid #00b8e6;
 }
 /* footer #social_links ul li a {
   color: lightgrey;
@@ -423,20 +417,15 @@ footer #social_links ul li a:hover {
   color: #00b8e6;
 } */
 
-
-#CopyR{
-width: 100%;
-box-sizing: border-box;
-padding: 7.5px;
-display: flex;
-color: lightgray;
-font-size: 16px;
-justify-content: center;
-text-align: center;
-
-
-
-
+#CopyR {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7.5px;
+  display: flex;
+  color: lightgray;
+  font-size: 16px;
+  justify-content: center;
+  text-align: center;
 }
 
 /* Media Query */

@@ -111,7 +111,7 @@ nav a:hover {
 #sectioni input {
   background-color: #00b8e6;
   color: black;
-  font-family: "Dancing Script", cursive;
+  font-family: "Lobster", cursive;
   font-size: 20px;
   font-weight: 200;
   border-radius: 8px;
@@ -121,7 +121,7 @@ nav a:hover {
 #sectioni input:hover {
   background-color: #00b8e6;
   color: #1f2937;
-  font-family: "Dancing Script", cursive;
+  font-family: "Lobster", cursive;
   border-radius: 8px;
   border: 2px solid white;
 }

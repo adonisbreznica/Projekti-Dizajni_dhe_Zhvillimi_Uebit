@@ -308,6 +308,8 @@ nav a:hover {
   gap: 100px;
   column-gap: 250px;
   justify-content: center;
+  border-bottom: 1px solid rgba(0, 184, 230, 0.3);
+  padding-bottom: 100px;
 }
 .card {
   padding-top: 50px;
@@ -351,6 +353,39 @@ nav a:hover {
       transparent 50%
     ),
     #02070a;
+}
+
+.fields-takeaction {
+  margin-top: 50px;
+  margin-left: 25%;
+  margin-right: 25%;
+  margin-bottom: 50px;
+  background-color: #02070a;
+  border: 1px solid rgba(0, 184, 230, 0.3);
+  background:
+    radial-gradient(circle at 50% 0%, rgba(0, 184, 230, 0.28), transparent 70%),
+    #02070a;
+  min-height: 170px;
+}
+.fields-takeaction h1 {
+  color: white;
+  text-align: center;
+  font-size: 32px;
+}
+.fields-takeaction h2 {
+  font-weight: 100;
+  color: white;
+  text-align: center;
+  font-size: 16px;
+  padding-bottom: 20px;
+}
+.fields-takeaction a {
+  background-color: #00b8e6;
+  color: #02070a;
+  padding: 12px 28px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
 }
 /* Background ?? Mundemi te shtojme edhe tek class sectioni-mid ket background *\ 
 /* AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA */

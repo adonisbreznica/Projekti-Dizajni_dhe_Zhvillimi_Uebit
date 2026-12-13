@@ -69,6 +69,11 @@ nav a:hover {
   text-decoration: none;
   font-weight: 600;
 }
+.center-buttoni:hover {
+  background-color: black;
+  border: 1px solid white;
+  color: #00b8e6;
+}
 #check,
 .menu-button {
   display: none;
@@ -326,6 +331,7 @@ nav a:hover {
   flex-direction: column;
   justify-content: space-between;
   box-shadow: 0 0 15px rgba(0, 184, 230, 0.3);
+  transition: transform 0.2s ease-in-out;
 }
 .number {
   font-size: 48px;
@@ -344,6 +350,7 @@ nav a:hover {
 .card:hover {
   background: #00b8e6;
   color: #02070a;
+  transform: translateY(-3px);
 }
 .stats {
   background:
@@ -379,7 +386,7 @@ nav a:hover {
   font-size: 16px;
   padding-bottom: 20px;
 }
-.fields-takeaction a {
+.take-action {
   background-color: #00b8e6;
   color: #02070a;
   padding: 12px 28px;
@@ -387,7 +394,111 @@ nav a:hover {
   text-decoration: none;
   font-weight: 600;
 }
-/* Background ?? Mundemi te shtojme edhe tek class sectioni-mid ket background *\ 
+.take-action:hover {
+  background-color: black;
+  border: 1px solid white;
+  color: #00b8e6;
+}
+/* Background ?? Mundemi te shtojme edhe tek class sectioni-mid ket background *\ */
+#top-wallet {
+  color: white;
+  background:
+    radial-gradient(
+      circle at 0% 100%,
+      rgba(0, 184, 230, 0.28),
+      transparent 40%
+    ),
+    #02070a;
+  min-height: 900px;
+}
+.main-wallet {
+  width: 1200px;
+  margin-left: 10%;
+  padding-top: 80px;
+  padding-left: -0px;
+}
+
+.wallet-fsection {
+  padding-top: 25px;
+  display: flex;
+  gap: 25px;
+  margin-bottom: 25px;
+  width: 1500px;
+}
+.wallet-maincard {
+  display: inline-block;
+  width: 100%;
+  background: #00b8e6;
+  color: #02070a;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  border: 2px solid #00b8e6;
+  border-radius: 8px;
+  height: 130px;
+}
+
+.wallet-maincard b {
+  display: block;
+  font-size: 26px;
+  margin: 4px 0;
+}
+.wallet-card {
+  width: 100%;
+  background: #00b8e6;
+  color: #02070a;
+  padding-bottom: 20px;
+  border: 2px solid #00b8e6;
+  border-radius: 8px;
+  height: 130px;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.4s ease;
+}
+.wallet-card:hover {
+  background: #02070a;
+  color: #00b8e6;
+  transform: translateY(-3px);
+}
+.wallet-card h2 {
+  padding-top: 15px;
+}
+.tables {
+  display: flex;
+  gap: 35px;
+  width: 1500px;
+  padding-bottom: 90px;
+}
+
+.box {
+  width: 100%;
+  padding: 20px;
+  border: 2px solid #00b8e6;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: white;
+}
+th {
+  text-align: left;
+  padding-bottom: 10px;
+  color: #00b8e6;
+}
+td {
+  padding: 14px 0;
+  border-top: 1px solid rgba(0, 184, 230, 0.3);
+}
+.pending {
+  color: orange;
+}
+.done {
+  color: LIGHTgreen;
+}
+.cancel {
+  color: red;
+}
 /* AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA */
 footer {
   width: 100%;

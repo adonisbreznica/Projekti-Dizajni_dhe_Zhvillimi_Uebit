@@ -594,7 +594,7 @@ footer #social_icons span {
 
 footer #social_icons span .footer_button {
   padding: 10px 20px;
-
+  cursor: pointer;
   border-radius: 20px;
   text-decoration: none;
   font-family: Sansation;

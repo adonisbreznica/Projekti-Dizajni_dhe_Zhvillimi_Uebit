@@ -33,49 +33,109 @@
   /* LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL
   */
   <main class="risk-main">
-    <form class="trade-details" action="signup.html" method="post">
-      <h1 class="risk-title">Trade Details</h1>
-      <label for="Symbol">Symbol:</label><br>
-      <select id="symbol" class="symbol">
-        <option value="BTC">BTC / USDT</option>
-        <option value="ETH">ETH / USDT</option>
-        <option value="SOL">SOL / USDT</option>
-        <option value="XRP">XRP / USDT</option>
-        <option value="BNB">BNB / USDT</option>
-        <option value="DOGE">DOGE / USDT</option>
-        <option value="ADA">ADA / USDT</option>
-        <option value="AVAX">AVAX / USDT</option>
-      </select><br>
-      <div class="col-risk">
-        <label for="account-balance">Account Balance</label>
-        <label for="risk-trade">Risk Per Trade %</label><br>
-      </div>
-      <div class="col-risk-input">
-        <input type="number" placeholder="10,000$">
-        <input type="number" placeholder="1%">
-      </div>
-      <div class="col-risk">
-        <label for="trade-type">Trade Type</label>
-        <label for="leverage-trade" class="leverage">Leverage x</label><br>
-      </div>
-      <div class="col-risk-input">
-        <select name="trade-type">
-          <option value="Long">Long</option>
-          <option value="Short">Short</option>
-        </select>
-        <input type="number" placeholder="10">
-      </div>
-      <label for="Symbol" class="entry-price">Entry price</label><br>
-      <input type="numbers" style="width: 98%;" placeholder="60,000">
-      <div class="col-risk">
-        <label for="account-balance">Account Balance</label>
-        <label for="riskreward-trade">Reward per Risk</label><br>
-      </div>
-      <div class="col-risk-input">
-        <input type="number" placeholder="10,000$">
-        <input type="number" placeholder="1%">
-      </div>
-    </form>
+    <h1>Risk Calculator</h1>
+    <p>Work out your stop loss, take profit, leverage, margin and liquidation price before you trade.</p>
+    <div class="risk-content">
+      <form class="trade-details" action="signup.html" method="post">
+        <h1 class="risk-title">Trade Details</h1>
+        <label for="Symbol">Symbol:</label><br>
+        <select id="symbol" class="symbol">
+          <option value="BTC">BTC / USDT</option>
+          <option value="ETH">ETH / USDT</option>
+          <option value="SOL">SOL / USDT</option>
+          <option value="XRP">XRP / USDT</option>
+          <option value="BNB">BNB / USDT</option>
+          <option value="DOGE">DOGE / USDT</option>
+          <option value="ADA">ADA / USDT</option>
+          <option value="AVAX">AVAX / USDT</option>
+        </select><br>
+        <div class="col-risk">
+          <label for="account-balance">Account Balance</label>
+          <label for="risk-trade" class="risk-trade">Risk Per Trade %</label><br>
+        </div>
+        <div class="col-risk-input">
+          <input type="number" placeholder="10,000$">
+          <input type="number" placeholder="1%">
+        </div>
+        <div class="col-risk">
+          <label for="trade-type">Trade Type</label>
+          <label for="leverage-trade" class="leverage">Leverage x</label><br>
+        </div>
+        <div class="col-risk-input">
+          <select name="trade-type" class="leverage-select">
+            <option value="Long">Long</option>
+            <option value="Short">Short</option>
+          </select>
+          <input type="number" placeholder="10">
+        </div>
+        <div class="entryprice-risk">
+          <label for="Symbol" class="entry-price">Entry price</label><br>
+          <input type="numbers" style="width: 98%;" placeholder="60,000">
+        </div>
+        <div class="col-risk">
+          <label for="account-balance">Stop loss distance</label>
+          <label for="riskreward-trade" class="rr-trade">Reward per Risk</label><br>
+        </div>
+        <div class="col-risk-input">
+          <input type="number" placeholder="3%">
+          <input type="number" placeholder="2">
+        </div>
+        <button id="button-risk" type="button">Calculate</button>
+      </form>
+      <section class="risk-table">
+        <div class="risk-box">
+          <h3>Results</h3>
+          <table>
+            <tr>
+              <th>PRICES</th>
+            </tr>
+            <tr>
+              <td>Stop Loss Price</td>
+            </tr>
+            <tr>
+              <td>Take Profit Price</td>
+            </tr>
+            <tr>
+              <td>Liquidation Price</td>
+            </tr>
+          </table>
+          <table style="margin-top: 20px;">
+            <tr>
+              <th>POSITION</th>
+            </tr>
+            <tr>
+              <td>Position Size</td>
+            </tr>
+            <tr>
+              <td>Position Value</td>
+            </tr>
+            <tr>
+              <td>Margin Needed</td>
+            </tr>
+          </table>
+          <table style="margin-top: 20px;">
+            <tr>
+              <th>PROFIT AND LOSS</th>
+            </tr>
+            <tr>
+              <td>Loss at Stop Loss</td>
+            </tr>
+            <tr>
+              <td>Profit at Take Profit</td>
+            </tr>
+            <tr>
+              <td>Fees (open + close)</td>
+            </tr>
+            <tr>
+              <td>Return on Margin at TP</td>
+            </tr>
+          </table>
+          <p id="note-risk">Liquidation price is an estimate and ignores maintenance margin. Your exchange's number may
+            differ. Trading
+            crypto is
+            risky, so never risk money you can't afford to lose.</p>
+        </div>
+    </div>
   </main>
   <footer style=" background-color: black;">
     <div id="nav">

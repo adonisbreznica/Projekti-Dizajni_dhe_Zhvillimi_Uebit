@@ -155,6 +155,13 @@ nav a:hover {
   margin-right: 30%;
   background-color: #02070a;
   border: 1px solid rgba(0, 184, 230, 0.3);
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(0, 184, 230, 0.28),
+      transparent 40%
+    ),
+    #02070a;
 }
 .hero {
   border-bottom: 1px solid rgba(0, 184, 230, 0.3);
@@ -336,9 +343,7 @@ nav a:hover {
   background: #00b8e6;
   color: #02070a;
 }
-/* #sectioni,
-.stats,
-.section-mid {
+.stats {
   background:
     radial-gradient(
       circle at 30% 20%,
@@ -346,8 +351,8 @@ nav a:hover {
       transparent 50%
     ),
     #02070a;
-} */
-/* Background ?? *\ 
+}
+/* Background ?? Mundemi te shtojme edhe tek class sectioni-mid ket background *\ 
 /* AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA */
 footer {
   width: 100%;

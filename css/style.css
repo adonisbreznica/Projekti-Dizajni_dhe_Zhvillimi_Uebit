@@ -421,7 +421,7 @@ nav a:hover {
   min-height: 900px;
 }
 .main-wallet {
-    display: flex;
+  display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
@@ -473,6 +473,15 @@ nav a:hover {
 }
 .wallet-card h2 {
   padding-top: 15px;
+}
+.main-wallet h1 {
+  text-align: left;
+  width: 98%;
+}
+#para1 {
+  margin: 0;
+  text-align: left;
+  width: 98%;
 }
 .tables {
   display: flex;
@@ -730,10 +739,16 @@ select {
   align-items: center;
   gap: 5%;
   /* padding-top: 65px; */
-  background: radial-gradient(circle at 60%  100%, rgba(0, 184, 230, 0.28), transparent 60%), #02070a;
+  background:
+    radial-gradient(
+      circle at 60% 100%,
+      rgba(0, 184, 230, 0.28),
+      transparent 60%
+    ),
+    #02070a;
 }
 
-#contact_content div{
+#contact_content div {
   background-color: #02070a;
   width: 80%;
   height: 28%;
@@ -745,7 +760,6 @@ select {
   justify-content: space-evenly;
   border: 1px solid rgba(0, 184, 230, 0.3);
   /* background: radial-gradient(circle at 0%  100%, rgba(0, 184, 230, 0.28), transparent 60%), #02070a; */
-
 }
 
 #contact_content p {
@@ -782,7 +796,7 @@ select {
   opacity: 0.8;
 }
 
-#contact_content_2{
+#contact_content_2 {
   width: 100%;
   height: 600px;
   padding-top: 65px;
@@ -808,7 +822,7 @@ select {
   color: white;
   display: flex;
   flex-direction: column;
-  justify-content:space-around;
+  justify-content: space-around;
   /* align-items: center; */
 }
 
@@ -838,7 +852,7 @@ select {
   font-size: 16px;
 }
 
-.contact-form textarea{
+.contact-form textarea {
   width: 100%;
   box-sizing: border-box;
   padding: 12px;
@@ -848,9 +862,7 @@ select {
   border: 1px solid #12303b;
   border-radius: 8px;
   font-size: 16px;
-      resize: none;
-
-
+  resize: none;
 }
 .contact-form input:focus {
   outline: none;
@@ -874,9 +886,9 @@ select {
   color: #02070a;
   border: 0;
   border-radius: 8px;
-   font-family: Sansation;
-   font-size: 18px;
-   font-weight: 700;
+  font-family: Sansation;
+  font-size: 18px;
+  font-weight: 700;
   cursor: pointer;
 }
 

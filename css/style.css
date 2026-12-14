@@ -739,10 +739,6 @@ select {
 
 }
 
-#contact_content :nth-child(2){
-   /* background: radial-gradient(circle at 100%  100%, rgba(0, 184, 230, 0.28), transparent 60%), #02070a; */
-
-}
 #contact_content p {
   background: transparent !important;
 }

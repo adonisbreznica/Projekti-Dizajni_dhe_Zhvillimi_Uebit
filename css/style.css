@@ -194,7 +194,7 @@ nav a:hover {
   content: "";
   flex: 1;
   height: 1px;
-  background: rgba(0, 184, 230, 1);
+  background: rgba(0, 184, 230, 0.6);
 }
 #button {
   background-color: #00b8e6;

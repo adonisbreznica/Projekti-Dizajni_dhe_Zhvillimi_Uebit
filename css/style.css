@@ -711,7 +711,46 @@ select {
     sans-serif;
   cursor: pointer;
 }
+/*contact------------------------------------------------------------------------------------------------------*/
+#contact_content{
+  width: 100%;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 65px;
+}
 
+#contact_content div{
+  width: 100%;
+  height: 28%;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+
+}
+#contact_content div p{
+  width: 40%;
+  height: 33%;
+  color: white;
+  margin: 0px;
+
+}
+#contact_content div img{
+  width: 40%;
+  height: 33%;
+  color: white;
+
+<<<<<<< Updated upstream
+=======
+
+}
+
+
+/*footer-------------------------------------------------------------------------------------------------------*/
+>>>>>>> Stashed changes
 footer {
   width: 100%;
   height: 200px;

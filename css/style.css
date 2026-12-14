@@ -79,9 +79,10 @@ nav a:hover {
 }
 .center-buttoni:hover {
   background-color: black;
-  border: 1px solid white;
+  border: 1px solid #00b8e6;
   color: #00b8e6;
 }
+
 #check,
 .menu-button {
   display: none;
@@ -202,6 +203,11 @@ nav a:hover {
   height: 35px;
   text-align: center;
   padding-top: 7px;
+}
+.button:hover {
+  background-color: black;
+  border: 1px solid #00b8e6;
+  color: #00b8e6;
 }
 #icon {
   border-radius: 25px;
@@ -404,7 +410,7 @@ nav a:hover {
 }
 .take-action:hover {
   background-color: black;
-  border: 1px solid white;
+  border: 1px solid #00b8e6;
   color: #00b8e6;
 }
 

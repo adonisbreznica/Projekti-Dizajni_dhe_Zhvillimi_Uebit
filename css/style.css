@@ -60,16 +60,22 @@ nav a:hover {
   display: block;
 }
 .center-buttoni {
+  font-size: 18px;
+  display: flex;
   position: absolute;
-  top: 27%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+  top: 23%;
+  left: 47%;
+  height: 25px;
+  width: 80px;
+  text-align: center;
   background-color: #00b8e6;
   color: #02070a;
   padding: 12px 28px;
   border-radius: 20px;
   text-decoration: none;
   font-weight: 600;
+  justify-content: center;
+  align-items: center;
 }
 .center-buttoni:hover {
   background-color: black;

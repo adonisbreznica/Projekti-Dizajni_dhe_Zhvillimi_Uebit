@@ -226,7 +226,6 @@ nav a:hover {
   padding-top: 180px;
   box-sizing: border-box;
   color: #fff;
-  font-family: Arial, sans-serif; /* ?? */
   background:
     radial-gradient(
       circle at 20% 20%,
@@ -401,6 +400,8 @@ nav a:hover {
   border: 1px solid white;
   color: #00b8e6;
 }
+
+
 /* Background ?? Mundemi te shtojme edhe tek class sectioni-mid ket background *\ */
 #top-wallet {
   color: white;
@@ -632,6 +633,87 @@ select {
   padding-top: 35px;
 }
 /* AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA */
+/* signin page */
+
+.signin-page {
+   min-height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 100px;
+  padding-bottom: 35px;
+  box-sizing: border-box;
+  color: #fff;
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(0, 184, 230, 0.28),
+      transparent 40%
+    ),
+    #02070a; 
+}
+
+.signin-form {
+  width: 100%;
+  max-width: 420px;
+  padding: 31px;
+  box-sizing: border-box;
+  background: #050e13;
+  border: 1px solid #12303b;
+  border-radius: 12px;
+}
+
+.signin-form h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+
+.signin-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.signin-form input[type="text"],
+.signin-form input[type="email"],
+.signin-form input[type="password"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin-bottom: 16px;
+  background: #02070a;
+  color: #fff;
+  border: 1px solid #12303b;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.signin-form input:focus {
+  outline: none;
+  border-color: #00b8e6;
+}
+.signin-terms {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  color: #8fa7b0;
+}
+.signin-terms label {
+  margin: 0;
+}
+.signin-form button {
+  width: 100%;
+  padding: 14px;
+  background: #00b8e6;
+  color: #02070a;
+  border: 0;
+  border-radius: 8px;
+  font:
+    bold 16px Arial,
+    sans-serif;
+  cursor: pointer;
+}
+
+
 footer {
   width: 100%;
   height: 200px;
@@ -662,6 +744,11 @@ footer #nav nav a {
   text-decoration: none;
   margin-left: 25px;
   font-size: 16px;
+}
+
+footer #nav nav a:hover{
+  color: #00b8e6;
+
 }
 
 footer #social_links ul {
@@ -734,6 +821,36 @@ footer #social_icons span .footer_button {
   font-size: 17px;
 }
 
+#footer_button_1{
+border:1px solid black;
+background-color: #00b8e6;
+box-sizing: border-box;
+
+
+
+}
+
+#footer_button_1:hover{
+border: none;
+color: #00b8e6;
+background-color: transparent;
+border:1px solid #00b8e6;
+}
+
+#footer_button_2{
+border:1px solid #00b8e6;
+background-color: transparent;
+color: #00b8e6;
+}
+
+
+#footer_button_2:hover{
+border: none;
+color: black;
+background-color: #00b8e6;
+border:1px solid #00b8e6;
+}
+
 /* footer #social_links ul li a {
   color: lightgrey;
   text-decoration: none;
@@ -770,7 +887,7 @@ footer #social_links ul li a:hover {
     cursor: pointer;
   }
   nav {
-    background-color: black;
+    background-color: transparent;
   }
   header nav {
     display: none;

@@ -948,7 +948,7 @@ footer #nav nav a:hover {
 }
 
 footer #social_links ul {
-  border-left: 1px solid rgba(0, 184, 230,0.6);
+  border-left: 1px solid rgba(0, 184, 230, 0.6);
   height: 100%;
   width: 100%;
   padding: 0px;
@@ -971,7 +971,7 @@ footer #social_links ul li a:hover {
 }
 
 footer #social_icons {
-  border-left: 1px solid rgba(0, 184, 230,0.6);
+  border-left: 1px solid rgba(0, 184, 230, 0.6);
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
